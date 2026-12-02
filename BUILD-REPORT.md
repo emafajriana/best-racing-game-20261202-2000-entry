@@ -2,6 +2,7 @@
 
 - **Competition:** best-racing-game-20261202-2000 — "Make the best racing game" ($100, top 50 paid)
 - **Repo:** https://github.com/emafajriana/best-racing-game-20261202-2000-entry
+- **Commit:** 1fba34b58caa71c37e028f5df318a61bc9e34184 (branch main)
 - **Title:** Monsoon Grand Prix — 9 circuits, 20 cars, 24 feats
 - **Status:** BUILT, pushed, NOT submitted (no submit/finish script run)
 
