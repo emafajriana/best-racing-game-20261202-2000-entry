@@ -1,0 +1,17 @@
+/* Monsoon Grand Prix — interface styling. Canvas does the racing; this
+   sheet keeps the page dark, centred and off the road. */
+html, body {
+  margin: 0; padding: 0; background: #0a1210; height: 100%;
+  font-family: "Trebuchet MS", "Segoe UI", Verdana, sans-serif;
+}
+#wrap {
+  min-height: 100vh; display: flex; flex-direction: column;
+  align-items: center; justify-content: center; gap: 8px;
+}
+#game {
+  width: min(1280px, 98vw); height: auto; display: block;
+  background: #0e1a16; border: 2px solid #1f3d33; border-radius: 10px;
+  box-shadow: 0 0 60px rgba(0, 0, 0, 0.7);
+  cursor: pointer;
+}
+#hint { color: #7fa89a; font-size: 12px; letter-spacing: 0.4px; }
